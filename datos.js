@@ -53,22 +53,22 @@ const DATOS = {
      fecha: formato AAAA-MM-DD
      El sitio marca solo la "Próxima" carrera según la fecha de hoy. */
   calendario: [
-  { fecha: "2026-11-20", carrera: "Fecha 1" },
-  { fecha: "2026-11-27", carrera: "Fecha 2" },
-  { fecha: "2026-12-04", carrera: "Fecha 3" },
-  { fecha: "2026-12-11", carrera: "Fecha 4" },
-  { fecha: "2026-12-18", carrera: "Fecha 5" },
-  { fecha: "2026-12-25", carrera: "Fecha 6" },
-  { fecha: "2027-01-01", carrera: "Fecha 7" },
-  { fecha: "2027-01-22", carrera: "Fecha 8 (Invitados)" },
-  { fecha: "2027-01-29", carrera: "Fecha 9" },
-  { fecha: "2027-02-05", carrera: "Fecha 10" },
-  { fecha: "2027-02-12", carrera: "Fecha 11 - Ronda 1 Playoffs" },
-  { fecha: "2027-02-19", carrera: "Fecha 12 - Ronda 1 Playoffs" },
-  { fecha: "2027-02-26", carrera: "Fecha 13 - Ronda 2 Playoffs" },
-  { fecha: "2027-03-05", carrera: "Fecha 14 - Ronda 2 Playoffs" },
-  { fecha: "2027-03-12", carrera: "Fecha 15 - Ronda 3 Playoffs" },
-  { fecha: "2027-03-19", carrera: "Fecha 16 - Ronda 3 Playoffs" }
+  { fecha: "2026-11-27", carrera: "Fecha 1" },
+  { fecha: "2026-12-04", carrera: "Fecha 2" },
+  { fecha: "2026-12-11", carrera: "Fecha 3" },
+  { fecha: "2026-12-18", carrera: "Fecha 4" },
+  { fecha: "2026-12-25", carrera: "Fecha 5" },
+  { fecha: "2026-01-01", carrera: "Fecha 6" },
+  { fecha: "2027-01-22", carrera: "Fecha 7" },
+  { fecha: "2027-01-29", carrera: "Fecha 8 (Invitados)" },
+  { fecha: "2027-02-05", carrera: "Fecha 9" },
+  { fecha: "2027-02-12", carrera: "Fecha 10" },
+  { fecha: "2027-02-19", carrera: "Fecha 11 - Ronda 1 Playoffs" },
+  { fecha: "2027-02-26", carrera: "Fecha 12 - Ronda 1 Playoffs" },
+  { fecha: "2027-03-05", carrera: "Fecha 13 - Ronda 2 Playoffs" },
+  { fecha: "2027-03-12", carrera: "Fecha 14 - Ronda 2 Playoffs" },
+  { fecha: "2027-03-19", carrera: "Fecha 15 - Ronda 3 Playoffs" },
+  { fecha: "2027-03-26", carrera: "Fecha 16 - Ronda 3 Playoffs" }
 ],
 
   /* ---------- Campeones históricos ----------
@@ -152,54 +152,212 @@ const DATOS = {
       fecha: "2026-11-27",
       sesiones: [
         { tipo: "serie", nombre: "Serie 1", orden: [
-          { piloto: "Piloto A", tiempo: "3:10.250" },
-          { piloto: "Piloto B", tiempo: "3:11.480" },
-          { piloto: "Piloto C", estado: "NT" },
-          { piloto: "Piloto D", estado: "NL" }
+          { piloto: "Braian Dupont", tiempo: "1:19.078" },
+          { piloto: "Valentín Giordani", tiempo: "1:21.886" },
+          { piloto: "Jonathan Resola", tiempo: "1:21.978" },
+          { piloto: "Tobías Larregui", tiempo: "1:22.732" },
+          { piloto: "Alan Renero", tiempo: "1:24.543" },
+          { piloto: "Marcelo Ausili", tiempo: "1:24.911" },
+          { piloto: "Juan Pablo Bray", tiempo: "1:25.630" },
         ]},
         { tipo: "serie", nombre: "Serie 2", orden: [
-          { piloto: "Piloto H", tiempo: "3:10.250" },
-          { piloto: "Piloto B", tiempo: "3:11.480" },
-          { piloto: "Piloto C", estado: "NT" },
-          { piloto: "Piloto D", estado: "NL" }
+          { piloto: "Agustín Colaneri", tiempo: "1:21.403" },
+          { piloto: "Roberto Calahorra", tiempo: "1:22.852" },
+          { piloto: "Luciano Torres", tiempo: "1:23.862" },
+          { piloto: "Facundo Ovejero", tiempo: "1:23.897" },
+          { piloto: "Ivano Bozetti", tiempo: "1:25.032" },
+          { piloto: "Lucas Blanc", tiempo: "1:25.635" },
+          { piloto: "Juan Pablo Schiel", tiempo: "1:26.443" }
         ]},
-        { tipo: "final", nombre: "Final", orden: [
-          { piloto: "Piloto B", tiempo: "9:30.120" },
-          { piloto: "Piloto A", tiempo: "9:31.004" },
-          { piloto: "Piloto D", tiempo: "9:35.870" }
-        ]}
-      ]
-    },
-    {
-      fecha: "2026-11-20",
-      sesiones: [
-        { tipo: "serie", nombre: "Serie 1", orden: [
-          { piloto: "Piloto A", tiempo: "3:09.800" },
-          { piloto: "Piloto B", tiempo: "3:10.900" },
-          { piloto: "Piloto C", tiempo: "3:12.100" }
+{ tipo: "serie", nombre: "Serie 3", orden: [
+  { piloto: "Ramiro Dailoff", tiempo: "1:21.130" },
+  { piloto: "Fernando Bonivardo", tiempo: "1:21.964" },
+  { piloto: "Cristian Nápoli", tiempo: "1:22.379" },
+  { piloto: "Javier Rey", tiempo: "1:22.442" },
+  { piloto: "Matías Lastra Meler", tiempo: "1:22.515" },
+  { piloto: "Lautaro Ford", tiempo: "1:26.336" }
+]},
+{ tipo: "serie", nombre: "Serie 4", orden: [
+  { piloto: "Luciano Vallejos", tiempo: "1:19.447" },
+  { piloto: "Matías Oyola", tiempo: "1:21.619" },
+  { piloto: "Axel Garabán", tiempo: "1:23.506" },
+  { piloto: "Gabriel Schiebelbein", tiempo: "1:24.353" },
+  { piloto: "Nicolás Palma", tiempo: "1:25.036" },
+  { piloto: "Braian Madril", tiempo: "1:25.428" },
+  { piloto: "Flavio Perugini", tiempo: "1:25.782" },
+  { piloto: "Albano Fabbi", tiempo: "1:31.121" }
+]},
+{ tipo: "serie", nombre: "Serie 5", orden: [
+  { piloto: "Juan Cruz Rodríguez", tiempo: "1:20.418" },
+  { piloto: "Eros Paglialunga", tiempo: "1:21.943" },
+  { piloto: "Gustavo Cutini", tiempo: "1:23.651" },
+  { piloto: "Braian López", tiempo: "1:25.464" },
+  { piloto: "Alihuen Marcos", tiempo: "1:26.309" },
+  { piloto: "Juan Manuel Andrada", tiempo: "1:26.871" },
+  { piloto: "Joaquín Toledo", tiempo: "1:27.272" }
+]},
+{ tipo: "serie", nombre: "Serie 6", orden: [
+  { piloto: "Fernando Saldamando", tiempo: "1:20.140" },
+  { piloto: "Ezequiel Roth", tiempo: "1:22.788" },
+  { piloto: "Jorge Fritz", tiempo: "1:23.439" },
+  { piloto: "Gonzalo Brezina", tiempo: "1:23.611" },
+  { piloto: "Valentín Tantuferi", tiempo: "1:25.590" },
+  { piloto: "Gastón Hock", tiempo: "1:25.870" },
+  { piloto: "José María Calvo", tiempo: "1:26.162" }
+]},
+{ tipo: "serie", nombre: "Serie 7", orden: [
+  { piloto: "Nicolás Montanari", tiempo: "1:21.376" },
+  { piloto: "Lucas Grill", tiempo: "1:22.558" },
+  { piloto: "Joaquín García", tiempo: "1:23.697" },
+  { piloto: "Emiliano Capdevilla", tiempo: "1:24.474" },
+  { piloto: "Daniel Burdiles", tiempo: "1:27.337" },
+  { piloto: "Kevin Jacob", tiempo: "1:36.609" }
+]},
+{ tipo: "serie", nombre: "Serie 8", orden: [
+  { piloto: "Roy Altamirano", tiempo: "1:20.936" },
+  { piloto: "Esteban Mancini", tiempo: "1:21.661" },
+  { piloto: "Carlos Puccinelli", tiempo: "1:22.876" },
+  { piloto: "Rodrigo Zubeldía", tiempo: "1:24.415" },
+  { piloto: "Nahuel Semeraro", tiempo: "1:25.315" },
+  { piloto: "Manuel Donadio", tiempo: "1:25.910" },
+  { piloto: "Numa Dailoff", tiempo: "1:28.166" }
+]},
+{ tipo: "serie", nombre: "Serie 9", orden: [
+  { piloto: "Juan Todino", tiempo: "1:19.674" },
+  { piloto: "Joaquín Andrade", tiempo: "1:21.157" },
+  { piloto: "Luciano Franchi", tiempo: "1:21.706" },
+  { piloto: "Aaron Jaca", tiempo: "1:23.551" },
+  { piloto: "Sebastián Burgos", tiempo: "1:23.889" },
+  { piloto: "Martín Becchio", tiempo: "1:25.954" },
+  { piloto: "Leandro Baeza", tiempo: "1:27.955" }
+]},
+{ tipo: "serie", nombre: "Serie 10", orden: [
+  { piloto: "Agustín Pérez Meler", tiempo: "1:21.408" },
+  { piloto: "Gastón Petracci", tiempo: "1:21.616" },
+  { piloto: "Kevin Altamirano", tiempo: "1:22.183" },
+  { piloto: "Rodrigo Perugini", tiempo: "1:23.669" },
+  { piloto: "Fernando Caputo", tiempo: "1:23.838" },
+  { piloto: "Nicolás Macazaga", tiempo: "1:24.386" },
+  { piloto: "Fabio Pérez", tiempo: "1:25.577" }
+]},
+        { tipo: "repechaje", nombre: "Repechaje 1", orden: [
+          { piloto: "Nicolás Macazaga", tiempo: "1:22.018" },
+          { piloto: "Alan Renero", tiempo: "1:23.473" },
+          { piloto: "Juan Pablo Brey", tiempo: "1:23.928" },
+          { piloto: "Gastón Hock", tiempo: "1:25.349" },
+          { piloto: "Braian López", tiempo: "1:25.693" },
+          { piloto: "Nicolás Palma", tiempo: "1:25.912" },
+          { piloto: "Gabriel Marco", tiempo: "1:26.644" },
+          { piloto: "José María Calvo", tiempo: "1:27.350" },
+          { piloto: "Juan Pablo Schiel", tiempo: "1:28.142" },
+          { piloto: "Daniel Burdiles", tiempo: "1:30.422" }
         ]},
-        { tipo: "serie", nombre: "Serie 2", orden: [
-          { piloto: "Piloto H", tiempo: "3:10.250" },
-          { piloto: "Piloto B", tiempo: "3:11.480" },
-          { piloto: "Piloto C", estado: "NT" },
-          { piloto: "Piloto D", estado: "NL" }
+        { tipo: "repechaje", nombre: "Repechaje 2", orden: [
+          { piloto: "Rodrigo Zubeldia", tiempo: "1:22.368" },
+          { piloto: "Martín Zabalegui", tiempo: "1:23.734" },
+          { piloto: "Marcelo Ausili", tiempo: "1:24.152" },
+          { piloto: "Fabio Pérez", tiempo: "1:26.257" },
+          { piloto: "Alihuen Marcos", tiempo: "1:26.471" },
+          { piloto: "Juan Manuel Andrada", tiempo: "1:26.719" },
+          { piloto: "Antonio Moyano", tiempo: "1:27.846" },
+          { piloto: "Manuel Donadio", tiempo: "1:28.258" },
+          { piloto: "Kevin Jacob", tiempo: "1:29.471" },
+          { piloto: "Nahuel Semeraro", tiempo: "1:32.101" },
+          { piloto: "Lucas Blanc", tiempo: "1:17.430" }
         ]},
-        { tipo: "repechaje", nombre: "Repechaje", orden: [
-          { piloto: "Piloto G", tiempo: "2:50.100" },
-          { piloto: "Piloto H", estado: "NT" }
+        { tipo: "repechaje", nombre: "Repechaje 3", orden: [
+          { piloto: "Emiliano Capdevilla", tiempo: "1:22.617" },
+          { piloto: "Braian Madril", tiempo: "1:23.957" },
+          { piloto: "Flavio Perugini", tiempo: "1:24.355" },
+          { piloto: "Martín Becchio", tiempo: "1:26.366" },
+          { piloto: "Ivano Bozetti", tiempo: "1:26.521" },
+          { piloto: "Agustín Ausili", tiempo: "1:26.702" },
+          { piloto: "Joaquín Toledo", tiempo: "1:26.751" },
+          { piloto: "Valentín Tantuferi", tiempo: "1:26.788" },
+          { piloto: "Iván Pallotti", tiempo: "1:26.908" },
+          { piloto: "Lautaro Ford", tiempo: "1:28.567" }
         ]},
         { tipo: "semifinal", nombre: "Semifinal 1", orden: [
-          { piloto: "Piloto A", tiempo: "5:00.000" },
-          { piloto: "Piloto D", tiempo: "5:01.000" }
+          { piloto: "Juan Cruz Rodríguez", tiempo: "1:37.460" },
+          { piloto: "Matías Oyola", tiempo: "1:38.077" },
+          { piloto: "Braian Dupont", tiempo: "1:39.051" },
+          { piloto: "Eros Paglialunga", tiempo: "1:39.523" },
+          { piloto: "Cristian Nápoli", tiempo: "1:40.031" },
+          { piloto: "Nicolás Montanari", tiempo: "1:40.366" },
+          { piloto: "Martín Zabalegui", tiempo: "1:41.541" },
+          { piloto: "Jorge Fritz", tiempo: "1:42.360" },
+          { piloto: "Tobías Larregui", tiempo: "1:43.716" },
+          { piloto: "Gustavo Cutini", tiempo: "1:44.001" },
+          { piloto: "Luciano Torres", tiempo: "1:45.305" },
+          { piloto: "Nicolás Macazaga", tiempo: "1:50.021" }
+        ]},
+        { tipo: "semifinal", nombre: "Semifinal 2", orden: [
+          { piloto: "Luciano Vallejos", tiempo: "1:36.795" },
+          { piloto: "Esteban Mancini", tiempo: "1:37.330" },
+          { piloto: "Roy Altamirano", tiempo: "1:38.359" },
+          { piloto: "Ezequiel Roth", tiempo: "1:39.555" },
+          { piloto: "Sebastián Burgos", tiempo: "1:40.000" },
+          { piloto: "Agustín Colaneri", tiempo: "1:40.250" },
+          { piloto: "Axel Garabán", tiempo: "1:40.642" },
+          { piloto: "Rodrigo Perugini", tiempo: "1:41.272" },
+          { piloto: "Rodrigo Zubeldía", tiempo: "1:42.175" },
+          { piloto: "Flavio Perugini", tiempo: "1:42.241" },
+          { piloto: "Fernando Bonivardo", tiempo: "1:42.572" },
+          { piloto: "Juan Pablo Bray", tiempo: "1:42.870" }
+        ]},
+        { tipo: "semifinal", nombre: "Semifinal 3", orden: [
+          { piloto: "Juan Todino", tiempo: "1:36.749" },
+          { piloto: "Luciano Franchi", tiempo: "1:37.613" },
+          { piloto: "Agustín Pérez Meler", tiempo: "1:38.193" },
+          { piloto: "Ramiro Dailoff", tiempo: "1:38.835" },
+          { piloto: "Matías Lastra Meler", tiempo: "1:39.305" },
+          { piloto: "Jonathan Resola", tiempo: "1:39.722" },
+          { piloto: "Roberto Calahorra", tiempo: "1:40.666" },
+          { piloto: "Aaron Jaca", tiempo: "1:41.493" },
+          { piloto: "Joaquín García", tiempo: "1:42.262" },
+          { piloto: "Emiliano Capdevilla", tiempo: "1:42.797" },
+          { piloto: "Gastón Hock", tiempo: "1:43.802" }
+        ]},
+        { tipo: "semifinal", nombre: "Semifinal 4", orden: [
+          { piloto: "Joaquín Andrade", tiempo: "1:37.478" },
+          { piloto: "Gonzalo Brezina", tiempo: "1:39.578" },
+          { piloto: "Carlos Pucinelli", tiempo: "1:40.323" },
+          { piloto: "Kevin Altamirano", tiempo: "1:41.062" },
+          { piloto: "Lucas Grill", tiempo: "1:41.286" },
+          { piloto: "Fernando Caputo", tiempo: "1:41.650" },
+          { piloto: "Fernando Saldamando", tiempo: "1:41.870" },
+          { piloto: "Gastón Petracci", tiempo: "1:42.645" },
+          { piloto: "Gabriel Schiebelbein", tiempo: "1:43.244" },
+          { piloto: "Alan Renero", tiempo: "1:43.293" },
+          { piloto: "Valentín Giordano", tiempo: "1:43.631" },
+          { piloto: "Marcelo Ausili", tiempo: "1:43.731" }
         ]},
         { tipo: "prefinal", nombre: "Prefinal", orden: [
-          { piloto: "Piloto A", tiempo: "4:00.000" },
-          { piloto: "Piloto D", tiempo: "4:01.000" }
+          { piloto: "Matías Lastra Meler", tiempo: "1:39.652" },
+          { piloto: "Ramiro Dailoff", tiempo: "1:40.011" },
+          { piloto: "Ezequiel Roth", tiempo: "1:40.160" },
+          { piloto: "Sebastián Burgos", tiempo: "1:40.255" },
+          { piloto: "Agustín Colaneri", tiempo: "1:41.503" },
+          { piloto: "Kevin Altamirano", tiempo: "1:41.698" },
+          { piloto: "Jonathan Resola", tiempo: "1:41.887" },
+          { piloto: "Lucas Grill", tiempo: "1:42.447" },
+          { piloto: "Axel Garabán", tiempo: "1:42.903" },
+          { piloto: "Cristian Nápoli", tiempo: "1:43.237" },
+          { piloto: "Eros Paglialunga", tiempo: "1:44.448" },
+          { piloto: "Nicolás Montanari", tiempo: "1:44.490" }
         ]},
         { tipo: "final", nombre: "Final", orden: [
-          { piloto: "Piloto A", tiempo: "9:20.000" },
-          { piloto: "Piloto D", tiempo: "9:25.000" },
-          { piloto: "Piloto B", tiempo: "9:26.000" }
+          { piloto: "Luciano Vallejos", tiempo: "2:07.926" },
+          { piloto: "Joaquín Andrade", tiempo: "2:09.730" },
+          { piloto: "Matías Oyola", tiempo: "2:10.674" },
+          { piloto: "Roy Altamirano", tiempo: "2:11.462" },
+          { piloto: "Agustín Pérez Meler", tiempo: "2:12.095" },
+          { piloto: "Esteban Mancini", tiempo: "2:12.691" },
+          { piloto: "Carlos Puccinelli", tiempo: "2:13.710" },
+          { piloto: "Luciano Franchi", tiempo: "2:14.082" },
+          { piloto: "Juan Cruz Rodríguez", tiempo: "2:14.218" },
+          { piloto: "Braian Dupont", tiempo: "2:15.385" },
+          { piloto: "Juan Todino", tiempo: "2:15.711" }
         ]}
       ]
     }
