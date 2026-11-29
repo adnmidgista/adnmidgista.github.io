@@ -58,7 +58,7 @@ const DATOS = {
   { fecha: "2026-12-11", carrera: "Fecha 3" },
   { fecha: "2026-12-18", carrera: "Fecha 4" },
   { fecha: "2026-12-25", carrera: "Fecha 5" },
-  { fecha: "2026-01-01", carrera: "Fecha 6" },
+  { fecha: "2027-01-01", carrera: "Fecha 6" },
   { fecha: "2027-01-22", carrera: "Fecha 7" },
   { fecha: "2027-01-29", carrera: "Fecha 8 (Invitados)" },
   { fecha: "2027-02-05", carrera: "Fecha 9" },
@@ -159,6 +159,7 @@ const DATOS = {
           { piloto: "Alan Renero", tiempo: "1:24.543" },
           { piloto: "Marcelo Ausili", tiempo: "1:24.911" },
           { piloto: "Juan Pablo Bray", tiempo: "1:25.630" },
+          { piloto: "Iván Pallotti", tiempo: "NL" },
         ]},
         { tipo: "serie", nombre: "Serie 2", orden: [
           { piloto: "Agustín Colaneri", tiempo: "1:21.403" },
@@ -203,7 +204,8 @@ const DATOS = {
   { piloto: "Gonzalo Brezina", tiempo: "1:23.611" },
   { piloto: "Valentín Tantuferi", tiempo: "1:25.590" },
   { piloto: "Gastón Hock", tiempo: "1:25.870" },
-  { piloto: "José María Calvo", tiempo: "1:26.162" }
+  { piloto: "José María Calvo", tiempo: "1:26.162" },
+  { piloto: "Marco Gabriel", tiempo: "NT" }
 ]},
 { tipo: "serie", nombre: "Serie 7", orden: [
   { piloto: "Nicolás Montanari", tiempo: "1:21.376" },
@@ -211,7 +213,8 @@ const DATOS = {
   { piloto: "Joaquín García", tiempo: "1:23.697" },
   { piloto: "Emiliano Capdevilla", tiempo: "1:24.474" },
   { piloto: "Daniel Burdiles", tiempo: "1:27.337" },
-  { piloto: "Kevin Jacob", tiempo: "1:36.609" }
+  { piloto: "Kevin Jacob", tiempo: "1:36.609" },
+  { piloto: "Agustín Ausili", tiempo: "NT" }
 ]},
 { tipo: "serie", nombre: "Serie 8", orden: [
   { piloto: "Roy Altamirano", tiempo: "1:20.936" },
@@ -253,7 +256,7 @@ const DATOS = {
           { piloto: "Daniel Burdiles", tiempo: "1:30.422" }
         ]},
         { tipo: "repechaje", nombre: "Repechaje 2", orden: [
-          { piloto: "Rodrigo Zubeldia", tiempo: "1:22.368" },
+          { piloto: "Rodrigo Zubeldía", tiempo: "1:22.368" },
           { piloto: "Martín Zabalegui", tiempo: "1:23.734" },
           { piloto: "Marcelo Ausili", tiempo: "1:24.152" },
           { piloto: "Fabio Pérez", tiempo: "1:26.257" },

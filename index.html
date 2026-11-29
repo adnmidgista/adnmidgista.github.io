@@ -229,7 +229,13 @@
       const registros = [];
       D.resultados.forEach((r, iFecha) => {
         r.sesiones.forEach((s, iSesion) => {
-          const estadoDe = (e) => String(e.estado || "").trim().toUpperCase();
+          const estadoDe = (e) => {
+            const marca = String(e.estado || "").trim().toUpperCase();
+            if (marca) return marca;
+            // Si escribieron NL o NT en el campo tiempo, también se toma como estado
+            const t = String(e.tiempo || "").trim().toUpperCase();
+            return t === "NL" || t === "NT" ? t : "";
+          };
           const rango = (e) => (estadoDe(e) === "NL" ? 1 : estadoDe(e) === "NT" ? 2 : 0);
           const entradas = s.orden
             .map((e) => (typeof e === "string" ? { piloto: e } : e))
@@ -306,11 +312,22 @@
       }
 
       /* ----- Posiciones (se calculan solas con los resultados) ----- */
+      // Punto extra por empezar la fecha: lo reciben los que corren las series
+      // (los NL no, porque no largaron). Se suma solo en posiciones y perfiles.
+      const PUNTOS_PARTICIPACION = D.puntosParticipacion === undefined ? 1 : D.puntosParticipacion;
+      const participaciones = {};
+      registros.forEach((g) => {
+        if (g.tipo === "serie") participaciones[g.iFecha + "|" + g.piloto] = true;
+      });
+
       const pilotos = {};
       registros.forEach((g) => {
         const p = pilotos[g.piloto] || (pilotos[g.piloto] = { nombre: g.piloto, puntos: 0, victorias: 0 });
         p.puntos += g.puntos;
         if (g.pos === 1 && VICTORIAS_EN.includes(g.tipo)) p.victorias += 1;
+      });
+      Object.keys(participaciones).forEach((clave) => {
+        pilotos[clave.slice(clave.indexOf("|") + 1)].puntos += PUNTOS_PARTICIPACION;
       });
 
       const ranking = Object.values(pilotos)
@@ -450,7 +467,8 @@
           .map((iF) => {
             const filas = porFecha[iF].slice().sort((a, b) =>
               ORDEN_TIPOS.indexOf(a.tipo) - ORDEN_TIPOS.indexOf(b.tipo) || a.iSesion - b.iSesion);
-            const ptsFecha = filas.reduce((suma, g) => suma + g.puntos, 0);
+            const bono = participaciones[iF + "|" + nombre] ? PUNTOS_PARTICIPACION : 0;
+            const ptsFecha = filas.reduce((suma, g) => suma + g.puntos, 0) + bono;
             const fecha = D.resultados[iF].fecha;
             const cal = D.calendario.find((c) => c.fecha === fecha);
             return `
@@ -472,6 +490,13 @@
                         <td>${g.tiempo ? esc(g.tiempo) : "–"}</td>
                         <td class="num">${formatoPts(g.puntos)}</td>
                       </tr>`).join("")}
+                    ${bono ? `
+                      <tr>
+                        <td>Participación en la fecha</td>
+                        <td class="pos">–</td>
+                        <td>–</td>
+                        <td class="num">${formatoPts(bono)}</td>
+                      </tr>` : ""}
                   </tbody>
                 </table>
               </div>`;
