@@ -168,7 +168,8 @@ const DATOS = {
           { piloto: "Facundo Ovejero", tiempo: "1:23.897" },
           { piloto: "Ivano Bozetti", tiempo: "1:25.032" },
           { piloto: "Lucas Blanc", tiempo: "1:25.635" },
-          { piloto: "Juan Pablo Schiel", tiempo: "1:26.443" }
+          { piloto: "Juan Pablo Schiel", tiempo: "1:26.443" },
+          { piloto: "Nehuen Dailoff", tiempo: "NL" }
         ]},
 { tipo: "serie", nombre: "Serie 3", orden: [
   { piloto: "Ramiro Dailoff", tiempo: "1:21.130" },
@@ -176,7 +177,9 @@ const DATOS = {
   { piloto: "Cristian Nápoli", tiempo: "1:22.379" },
   { piloto: "Javier Rey", tiempo: "1:22.442" },
   { piloto: "Matías Lastra Meler", tiempo: "1:22.515" },
-  { piloto: "Lautaro Ford", tiempo: "1:26.336" }
+  { piloto: "Lautaro Ford", tiempo: "1:26.336" },
+  { piloto: "Santiago Aman", tiempo: "NL" },
+  { piloto: "Antonio Moyano", tiempo: "NL" }
 ]},
 { tipo: "serie", nombre: "Serie 4", orden: [
   { piloto: "Luciano Vallejos", tiempo: "1:19.447" },
@@ -192,6 +195,7 @@ const DATOS = {
   { piloto: "Juan Cruz Rodríguez", tiempo: "1:20.418" },
   { piloto: "Eros Paglialunga", tiempo: "1:21.943" },
   { piloto: "Gustavo Cutini", tiempo: "1:23.651" },
+  { piloto: "Martín Zabalegui", tiempo: "1:24.335" },
   { piloto: "Braian López", tiempo: "1:25.464" },
   { piloto: "Alihuen Marcos", tiempo: "1:26.309" },
   { piloto: "Juan Manuel Andrada", tiempo: "1:26.871" },
@@ -205,7 +209,7 @@ const DATOS = {
   { piloto: "Valentín Tantuferi", tiempo: "1:25.590" },
   { piloto: "Gastón Hock", tiempo: "1:25.870" },
   { piloto: "José María Calvo", tiempo: "1:26.162" },
-  { piloto: "Marco Gabriel", tiempo: "NT" }
+  { piloto: "Gabriel Marco", tiempo: "NT" }
 ]},
 { tipo: "serie", nombre: "Serie 7", orden: [
   { piloto: "Nicolás Montanari", tiempo: "1:21.376" },
@@ -246,7 +250,7 @@ const DATOS = {
         { tipo: "repechaje", nombre: "Repechaje 1", orden: [
           { piloto: "Nicolás Macazaga", tiempo: "1:22.018" },
           { piloto: "Alan Renero", tiempo: "1:23.473" },
-          { piloto: "Juan Pablo Brey", tiempo: "1:23.928" },
+          { piloto: "Juan Pablo Bray", tiempo: "1:23.928" },
           { piloto: "Gastón Hock", tiempo: "1:25.349" },
           { piloto: "Braian López", tiempo: "1:25.693" },
           { piloto: "Nicolás Palma", tiempo: "1:25.912" },
