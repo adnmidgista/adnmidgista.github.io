@@ -803,7 +803,7 @@ const DATOS = {
           { piloto: "Emiliano Capdevila", tiempo: "1:40.086" },
           { piloto: "Lucas Grill", tiempo: "1:40.510" },
           { piloto: "Sebastián Burgos", tiempo: "1:40.746" },
-          { piloto: "Iván Pallotti", tiempo: "1:42.409" }
+          { piloto: "Iván Pallotti", tiempo: "9:99.999" }
         ]},
         { tipo: "final", nombre: "Final", orden: [
           { piloto: "Luciano Franchi", tiempo: "2:04.871" },
